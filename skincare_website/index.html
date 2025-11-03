@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--Font Family: Crimson-->
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro&display=swap">
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+		<div class="container-fluid">
+			<a class="navbar-brand nav-logo" href="index.html">
+				<img src="images/b7ac4ff1-4b80-4eb6-b551-151bcfbbbf29-removebg-preview 1.png" alt="E-Shop"
+                style="width: 100px;">
+                <h6>Aurora Skin Co</h6>
+			</a>
+
+			<!-- Hamburger toggle for small screens -->
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarRows">
+			<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<!-- Collapsible content -->
+			<div class="collapse navbar-collapse" id="navbarRows">
+
+				<div class="w-100 d-flex flex-column me-5">
+					
+					<ul class="navbar-nav w-100 justify-content-center align-items-center gap-2">
+						<!-- Search form -->
+						<li class="nav-item ">
+							<form class="search-form" role="search" id="search-form">
+								<input class="form-control form-control-sm" type="search" placeholder="Search product category">
+                                <a href="skincare.html">
+                                <img src="images/nav-icon (1).png" alt="search">
+                                </a>
+							</form>
+						</li>
+
+                        <!-- Register button -->
+                        <li class="nav-item"><a class="nav-link d-flex align-items-center gap-2" href="#">
+							<a href="" id="registerBtn" class="registerbtn" data-bs-toggle="modal" data-bs-target="#registerModal">Register</a>
+						</a></li>
+
+                        <!--Register Modal -->
+                        <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-lg">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                               
+                                </div>
+                                <div class="modal-body">
+                                    <div class="registermodal">
+                                        <div class="register-form">
+                                            <div class="register-btn-container">
+                                                <h3 class="modal-title">Register Free!</h3>
+                                                <button
+                                                    type="button"
+                                                    class="btn-close"
+                                                    data-bs-dismiss="modal"
+                                                    aria-label="Close"
+                                                ></button>
+                                            </div>
+                                            <input type="text" class="form-control mb-3" placeholder="Enter Your e-mail" />
+                                            <input type="password" class="form-control mb-3" placeholder="Password" />
+                                            <div class="register-btn-container">
+                                                <button id="loginBtn" class="registerbtn"> Login</button>
+                                                <a href="">Forgot Your Password?</a>
+                                            </div>
+                                            <div class="register-btn-container">
+                                                <div class="pink-line"></div>
+                                                <h5>Sign Up Using</h5>
+                                                <div class="pink-line"></div>
+                                            </div>
+                                            <div class="signin-using-container">
+                                                <a href="https://accounts.google.com/servicelogin?service=mail" target="_blank" ><img src="images/signin (1).png" alt="Google"></a>
+                                                <a href="https://auth.meta.com/" target="_blank"><img src="images/signin (2).png" alt="Meta"></a>
+                                                <a href="https://www.instagram.com/accounts/login/?hl=en" target="_blank" ><img src="images/signin (3).png" alt="instagram"></a>
+                                                <a href="https://x.com/i/flow/login?lang=en" target="_blank" ><img src="images/signin (4).png" alt="Whatsapp"></a>
+                                            </div>
+                                            <div class="register-btn-container">
+                                                <p>Don't have an account ?</p>    
+                                                <p id="openLoginBtn" class="theme-text">Create New Account</p>
+                                            </div>
+                                        </div>
+                                        <img src="images/1eac1217-55f9-47c9-b7c1-fb018280bd68 1.png"
+                                            alt = "image">
+                                    </div>
+                               </div>
+                                <div class="modal-footer">
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+
+                         <!-- Login Modal -->
+                        <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-lg">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                </div>
+                                <div class="modal-body">
+                                
+                                     <div class="loginmodal">
+                                        <img src="images/4 Ways EdTech Platforms Enhance The Learning Experience With AI 1.png"
+                                            alt = "image">
+                                        <div class="register-form">
+                                            <div class="register-btn-container">
+                                                <h3 class="modal-title">Signup</h3>
+                                                <button
+                                                    type="button"
+                                                    class="btn-close"
+                                                    data-bs-dismiss="modal"
+                                                    aria-label="Close"
+                                                ></button>
+                                            </div>
+                                            <input type="text" class="form-control mb-3" placeholder="Full Name" />
+                                            <input type="text" class="form-control mb-3" placeholder="Enter Your e-mail" />
+                                            <input type="password" class="form-control mb-3" placeholder="Password" />
+                                            <div class="register-btn-container">
+                                                <button id="loginBtn" class="registerbtn"> Signup</button>
+                                            </div>
+                                            <div class="register-btn-container">
+                                                <p>Already Have an account?</p>    
+                                                <p class="theme-text">Login</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+
+
+
+
+
+                        <!-- My Account -->
+						<li class="d-none nav-item dropdown" id="myaccount"> 
+							<a class="nav-link" href="" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+								<img src="images/Skine care website images.png" style="width:60px;" alt="My Account">
+							</a>
+							<ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item border-bottom" href="">									
+									<h6>My Accounts</h6>
+								</a></li>
+								<li>
+                                    <a  class="dropdown-item dropdownitem-flex" href="myaccount.html">									
+                                        <h6>Personal Information</h6>
+                                        <h6>➔</h6>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a  class="dropdown-item dropdownitem-flex" href="myorder.html">									
+                                        <h6>My order</h6>
+                                        <h6>➔</h6>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a  class="dropdown-item dropdownitem-flex" href="track.html">									
+                                        <h6>Tracking order</h6>
+                                        <h6>➔</h6>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a  class="dropdown-item dropdownitem-flex" href="myaccount.html">									
+                                        <h6>Password Manager</h6>
+                                        <h6>➔</h6>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item dropdownitem-flex" href="myaccount.html">									
+                                        <h6>Logout</h6>
+                                        <h6>➔</h6>
+                                    </a>
+                                </li>
+							</ul>
+						</li>
+                        <!-- Wishlist -->
+						<li id="wishlistBtn" class="d-none nav-item"><a class="nav-link" href="wishlist.html">
+							<img src="Images/nav-icon (2).png" alt="Wishlist">
+						</a></li>
+						
+						<!-- Cart -->
+						<li id="cartBtn" class="d-none nav-item"><a class="nav-link" href="cart.html">
+							<img src="Images/nav-icon (3).png" alt="Cart">
+						</a></li>
+
+						<!-- Notification -->
+						<li id="notification" class="d-none nav-item" data-bs-toggle="modal" data-bs-target="#notificationModal"><a class="nav-link" href="#">
+							<img src="Images/nav-icon (4).png" alt="Notification">
+						</a></li>
+                            <!--Notification  Modal -->
+                        <div class="modal fade" id="notificationModal" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header notification-bg">
+                                <h5 class="modal-title"></h5>
+                                <button
+                                    type="button"
+                                    class="btn-close"
+                                    data-bs-dismiss="modal"
+                                    aria-label="Close"
+                                ></button>
+                                </div>
+                                <div class="modal-body notification-bg">
+                                    <p>Glow Alert! Your favorite skincare essential is here!</p>
+                                    <p>Discover the secret to radiant, healthy skin with our new [Product Name]. Packed with nourishing ingredients and dermatologist-approved for daily use, it’s the perfect addition to your skincare routine.</p>
+                                </div>
+                                <div class="modal-footer notification-bg">
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+					</ul>
+<!-- Second line: Main Navbar items -->
+					<ul class="navbar-nav w-100 justify-content-center gap-5 align-items-center">
+						<li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+						<li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+						<li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+						<li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</nav>
+
+
+    <div class="main-container">
+        <div class="main-container-item">
+            <div class="theme_btn">
+                The Best Online Aurora skin Co
+            </div>
+            <h1>Explore Our <span class="text-theme">Modern</span> </h1>
+            <h4 class="text-theme1">Skin Care collection</h4>
+            <em>A calming, full-width hero banner showcasing elegant 
+                skincare products against a soft, neutral background. 
+                Natural elements like aloe leaves, green foliage, 
+                or marble surfaces subtly highlight the brand's organic 
+                and high-quality ingredients.</em>
+            <div class="shopbtn-wrapper">
+                <a href="shop.html" class="theme_btn1">Shop now ➔</a>
+                <a href="direct-enquiry.html" class="underline-wrapper">
+                    <h6>Enquiry Skin Care</h6>
+                    <div class="underline-container">
+                        <div class="dot"></div>
+                        <div class="line"></div>
+                        <div class="dot"></div>
+                    </div>
+                </a>
+            </div>
+            <div class="shopbtn-wrapper">
+            </div>
+            <div class="rating-wrapper">
+                <div class="add-btn-wrapper">
+                    <img src="images/Group 452.png" alt="images">
+                    <div class="add-btn">+</div>
+                </div>
+                <div>
+                    <h4>4.9k Ratings+</h4>
+                    <p>Trusted by 50k customers</p>
+                </div>
+            </div>
+        </div>
+        <img src="images/Ready_to_ditch_harsh_chemicals_and_glow_the_-removebg-preview (1) 1.png" alt="Main Image">
+    </div>
+
+    <h2 class="text-center m-4">Why Choose Us</h2>
+
+    <div class="whychoose-wrapper">
+        <div class="whychoose-container">
+            <div class="whychoose-imgframe">
+                <img src="images/ChatGPT_Image_Aug_12__2025__03_43_19_PM-removebg-preview 1.png" alt="Image">
+            </div>
+            <h4>Premium Natural Ingredients</h4>
+        </div>
+        <div class="whychoose-container">
+            <div class="whychoose-imgframe">
+                <img src="images/ChatGPT_Image_Aug_12__2025__03_55_59_PM-removebg-preview 1.png" alt="image">
+            </div>
+            <h4>Dermatologist Approved</h4>
+        </div>
+        <div class="whychoose-container">
+            <div class="whychoose-imgframe">
+                <img src="images/7_Steps_to_Master_Sustainable_Living-removebg-preview 1.png" alt="image">
+            </div>
+            <h4>Cruelty-Free & Eco-Friendly</h4>
+        </div>
+        <div class="whychoose-container">
+            <div class="whychoose-imgframe">
+                <img src="images/Stress_triggers_responses_in_your_body_that_can_-removebg-preview 1.png" alt="image">
+            </div>
+            <h4>Visible Results</h4>
+        </div>
+    </div>
+
+    
+    <div class="home-about-wrapper">
+        <img src="images/_add_this_picture_on_your_vision_board__-removebg-preview 1.png" alt="About US">
+        <div class="">
+            <h1 class="text-center ">About us</h1>
+            <h4>At [<span class="text-theme"> Aurora Skin Co </span>] we believe that skincare is more than just a routine 
+                — it's self-care. Our journey began with a simple mission: to create 
+                gentle effective and science-backed skincare that works in harmony 
+                with nature.</h4>
+            <h4>We are proudly cruelty-free, eco-conscious, and committed to transparency,
+                 so you know exactly what goes into every bottle. Because your skin 
+                 deserves nothing but the best.</h4>
+        </div>
+    </div>
+
+
+    <h2 class="text-center m-4">Feature Products</h2>
+
+    <div class="feature-products">
+        <div class="product-container">
+                <div class="off-container">
+                    <p>35%off</p>
+                    <img
+                        class="wishlist-icon"
+                        src="images/wishlist (2).png"
+                        data-liked="images/wishlist (2).png"
+                        data-unliked="images/wishlist (1).png"
+                        data-state="unliked"
+                        alt="wishlist icon">
+                </div>
+                <a href="prod-desc.html" >
+                    <img src="images/ChatGPT Image Aug 13, 2025, 06_33_32 AM 1.png" 
+                    alt="product" class="product-container-img">
+                </a>
+                <div class="product-details-container">
+                    <h5>The Gentle Foaming Cleanser</h5>
+                    <div class="product-inner-container">
+                        <div>
+                            <img src="images/Star 5.png" alt="star">
+                            <img src="images/Star 5.png" alt="star">
+                            <img src="images/Star 5.png" alt="star">
+                            <img src="images/Star 5.png" alt="star">
+                            <img src="images/Star 5.png" alt="star">
+                        </div>
+                        <p>( 2000 Reviews )</p>
+                    </div>
+                    <div>Rs:1000</div>
+                    <div class="product-inner-container">
+                        <a href="billing.html" class="btn buy-now-btn">Buy Now</a>
+                        <div class="product-inner-container">
+                            <img src="images/Frame.png" alt="cart image">
+                            <a href="cart.html" class="yellow-text">ADD +</a>
+                        </div>
+                        <img src="images/Group 30714.png" alt="Users" style="width: 50px;">
+                    </div>
+                </div>
+        </div>
+
+        <div class="product-container">
+            <div class="off-container">
+                <p>35%off</p>
+                <img
+                    class="wishlist-icon"
+                    src="images/wishlist (2).png"
+                    data-liked="images/wishlist (2).png"
+                    data-unliked="images/wishlist (1).png"
+                    data-state="unliked"
+                    alt="wishlist icon">
+            </div>
+            <a href=" " >
+                <img src="images/ChatGPT Image Aug 13, 2025, 07_26_23 AM 1.png" 
+                alt="product" class="product-container-img">
+            </a>
+            <div class="product-details-container">
+                <h5>The overnight repair cream</h5>
+                <div class="product-inner-container">
+                    <div>
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                    </div>
+                    <p>( 2000 Reviews )</p>
+                </div>
+                <div>Rs:1000</div>
+                <div class="product-inner-container">
+                    <div class="btn buy-now-btn">Buy Now</div>
+                    <div class="product-inner-container">
+                        <img src="images/Frame.png" alt="cart image">
+                        <p class="yellow-text">ADD +</p>
+                    </div>
+                    <img src="images/Group 30714.png" alt="Users" style="width: 50px;">
+                </div>
+            </div>
+        </div>
+
+        <div class="product-container">
+            <div class="off-container">
+                <p>35%off</p>
+                <img
+                    class="wishlist-icon"
+                    src="images/wishlist (2).png"
+                    data-liked="images/wishlist (2).png"
+                    data-unliked="images/wishlist (1).png"
+                    data-state="unliked"
+                    alt="wishlist icon">
+            </div>
+            <a href=" " >
+                <img src="images/ChatGPT Image Aug 13, 2025, 08_08_06 AM 1.png" 
+                alt="product" class="product-container-img">
+            </a>
+            <div class="product-details-container">
+                <h5>The Vitamin-c Serum</h5>
+                <div class="product-inner-container">
+                    <div>
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                    </div>
+                    <p>( 2000 Reviews )</p>
+                </div>
+                <div>Rs:1000</div>
+                <div class="product-inner-container">
+                    <div class="btn buy-now-btn">Buy Now</div>
+                    <div class="product-inner-container">
+                        <img src="images/Frame.png" alt="cart image">
+                        <p class="yellow-text">ADD +</p>
+                    </div>
+                    <img src="images/Group 30714.png" alt="Users" style="width: 50px;">
+                </div>
+            </div>
+        </div>
+
+        <div class="product-container">
+            <div class="off-container">
+                <p>35%off</p>
+                <img
+                    class="wishlist-icon"
+                    src="images/wishlist (2).png"
+                    data-liked="images/wishlist (2).png"
+                    data-unliked="images/wishlist (1).png"
+                    data-state="unliked"
+                    alt="wishlist icon">
+            </div>
+            <a href=" " >
+                <img src="images/ChatGPT Image Aug 13, 2025, 08_20_41 AM 1.png" 
+                alt="product" class="product-container-img">
+            </a>
+            <div class="product-details-container">
+                <h5>The Vitamin-c Serum</h5>
+                <div class="product-inner-container">
+                    <div>
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                    </div>
+                    <p>( 2000 Reviews )</p>
+                </div>
+                <div>Rs:1000</div>
+                <div class="product-inner-container">
+                    <div class="btn buy-now-btn">Buy Now</div>
+                    <div class="product-inner-container">
+                        <img src="images/Frame.png" alt="cart image">
+                        <p class="yellow-text">ADD +</p>
+                    </div>
+                    <img src="images/Group 30714.png" alt="Users" style="width: 50px;">
+                </div>
+            </div>
+        </div>
+
+        <div class="product-container">
+            <div class="off-container">
+                <p>35%off</p>
+                <img
+                    class="wishlist-icon"
+                    src="images/wishlist (2).png"
+                    data-liked="images/wishlist (2).png"
+                    data-unliked="images/wishlist (1).png"
+                    data-state="unliked"
+                    alt="wishlist icon">
+            </div>
+            <a href=" " >
+                <img src="images/ChatGPT Image Aug 13, 2025, 07_48_27 AM 1.png" 
+                alt="product" class="product-container-img">
+            </a>
+            <div class="product-details-container">
+                <h5>The overnight repair cream</h5>
+                <div class="product-inner-container">
+                    <div>
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                    </div>
+                    <p>( 2000 Reviews )</p>
+                </div>
+                <div>Rs:1000</div>
+                <div class="product-inner-container">
+                    <div class="btn buy-now-btn">Buy Now</div>
+                    <div class="product-inner-container">
+                        <img src="images/Frame.png" alt="cart image">
+                        <p class="yellow-text">ADD +</p>
+                    </div>
+                    <img src="images/Group 30714.png" alt="Users" style="width: 50px;">
+                </div>
+            </div>
+        </div>
+
+        <div class="product-container">
+            <div class="off-container">
+                <p>35%off</p>
+                <img
+                    class="wishlist-icon"
+                    src="images/wishlist (2).png"
+                    data-liked="images/wishlist (2).png"
+                    data-unliked="images/wishlist (1).png"
+                    data-state="unliked"
+                    alt="wishlist icon">
+            </div>
+            <a href=" " >
+                <img src="images/ChatGPT Image Aug 13, 2025, 07_06_07 AM 1.png" 
+                alt="product" class="product-container-img">
+            </a>
+            <div class="product-details-container">
+                <h5>The Gentle Foaming Cleanser</h5>
+                <div class="product-inner-container">
+                    <div>
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                        <img src="images/Star 5.png" alt="star">
+                    </div>
+                    <p>( 2000 Reviews )</p>
+                </div>
+                <div>Rs:1000</div>
+                <div class="product-inner-container">
+                    <div class="btn buy-now-btn">Buy Now</div>
+                    <div class="product-inner-container">
+                        <img src="images/Frame.png" alt="cart image">
+                        <p class="yellow-text">ADD +</p>
+                    </div>
+                    <img src="images/Group 30714.png" alt="Users" style="width: 50px;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <h2 class="text-center m-4">Special Offers & Promotions</h2>
+
+    <p class="offer-header2"> Limited Time Only - Glow More, Spend Less!</p>
+
+
+    <div class="offer-wrapper">
+        <div>
+            <h2> 1. Buy 2 Get 1 Free</h2>
+            <h4>Stock up on your favorites — add 3 items to your cart and the lowest-priced 
+                item is on us!</h4>
+
+            <h2>2. Seasonal Skincare Sale - Up to 30% Off</h2>
+            <h4>Hydrate, protect, and glow with discounts across our best-selling ranges. </h4>
+
+            <h2>3. Free Shipping Over ₹999 / $50</h2>
+            <h4>Enjoy free delivery on all orders above the minimum spend.</h4>
+        </div>
+        <img src="images/5b02f156-de46-4cd8-bb56-eddd0290afff-removebg-preview 1.png" alt="Offer">
+    </div>
+
+    
+ 
+    <h2 class="text-center m-4">Frequently Asked Questions</h2>
+
+    <div class="accordian-container">
+        <div class="accordion accordion-flush" id="accordionFlush">
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                1. Are your products suitable for all skin types ?
+            </button>
+            </h2>
+            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+                Yes! Our formulas are dermatologist-tested and designed to be gentle yet 
+                effective for every skin type, including sensitive skin.
+            </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                2. Do you test on animals ?
+            </button>
+            </h2>
+            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+                Delivery times vary based on your location and the product availability. 
+                Most orders are delivered within 5-10 business days. Custom-made items 
+                may take longer.
+            </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                3. Are your products vegan ?
+            </button>
+            </h2>
+            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body">
+                Yes, you can return eligible items within 7 days of delivery. Items must be 
+                unused and in original condition. Please check our Return Policy for 
+                details.
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-links">
+                <img style="width: 150px;" src="images/b7ac4ff1-4b80-4eb6-b551-151bcfbbbf29-removebg-preview 1.png">
+                <p>Aurora Skin Co</p>
+            </div>
+            <div class="footer-links">
+                <h5>About Us</h5>
+                <a href="">Who We Are</a>
+                <a href="">Our Mission</a>
+                <a href="">How It Works</a>
+                <a href="">Blog</a>
+            </div>
+            <div class="footer-links">
+                <h5>Quick Links</h5>
+                <a href="">Browse </a>
+                <a href="">Products</a>
+                <a href="">Services</a>
+                <a href="">FAQs</a>
+            </div>
+            <div class="footer-links">
+                <h5>Contact & Social</h5>
+                <p>123 saik Street, Chennai, TN</p>
+                <p>+91-7867980-688</p>
+                <p>Aur@aurora skin co.com</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-links">
+                    <h5>Follow Us On :</h5>
+                    <div class="social-links">
+                        <a href="https://www.youtube.com/" target="_blank" ><img src="images/social (1).png" alt="Youtube"></a>
+                        <a href="https://www.google.com/" target="_blank" ><img src="images/social (4).png" alt="Google"></a>
+                        <a href="https://www.facebook.com/" target="_blank"><img src="images/social (3).png" alt="Meta"></a>
+                        <a href="https://x.com/" target="_blank" ><img src="images/social (2).png" alt="Whatsapp"></a>
+                       </div>	
+                </div>
+            </div>
+            <div class="footer-links">
+                <img src="images/7f05010c-beab-4a8b-b879-b05ccee3f9cb 1.png" alt="image" 
+                style="width: 150px;">
+            </div>
+        </div>
+        <div class="copyright-container">
+            <p>© 2025 Aurora skin co. All rights reserved.</p>
+            <p>Terms & Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
